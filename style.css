@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #ffe4e1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    max-width: 380px;
+    width: 90%;
+}
+
+.heart-icon {
+    font-size: 4rem;
+    margin-bottom: 10px;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+h1 {
+    color: #d63384;
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+}
+
+.btn-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+button {
+    padding: 10px 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#yesBtn {
+    background-color: #ff4d6d;
+    color: white;
+}
+
+#noBtn {
+    background-color: #6c757d;
+    color: white;
+    position: absolute;
+    z-index: 1000;
+}
+
+.hidden {
+    display: none;
+}
+
+/* BAGIAN FOTO BULAT */
+.photo-container {
+    margin: 15px auto;
+    width: 150px;
+    height: 150px;
+    border: 5px solid #ffcad4;
+    border-radius: 50%;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.photo-container:hover {
+    transform: scale(1.1);
+}
+
+#fotoCinta {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* BAGIAN INPUT */
+.input-group {
+    margin-top: 15px;
+}
+
+textarea {
+    width: 100%;
+    height: 70px;
+    padding: 10px;
+    border: 2px solid #ffcad4;
+    border-radius: 10px;
+    resize: none;
+    outline: none;
+    text-align: center;
+}
+
+textarea:focus {
+    border-color: #ff4d6d;
+}
+
+.sub-text {
+    font-size: 1.1rem;
+    color: #ff4d6d;
+    font-weight: bold;
+}
+
+.instruction {
+    font-size: 0.75rem;
+    color: #888;
+    margin-top: 10px;
+    font-style: italic;
+}
